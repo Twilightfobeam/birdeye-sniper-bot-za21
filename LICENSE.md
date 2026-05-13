@@ -1,4 +1,4 @@
-# 
+# Get the ultimate birdeye sniper bot with vip MEV Bot for birdeye sniper bot | private-RPC-nodes & proxy-transactions. Featuring private-RPC-nodes and proxy-transactions, it's the
 
 
 
